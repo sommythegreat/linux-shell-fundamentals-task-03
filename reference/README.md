@@ -1,0 +1,1 @@
+Adapted worksheet (study copy): sourced from the user-provided Cisco Networking Academy 4.2.7 shell lab, 2018-2020. Example prompt identifiers were changed to `GH05T@labvm`. Other original sample usernames and home paths may remain. This is not an official Cisco revision.

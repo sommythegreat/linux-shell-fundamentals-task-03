@@ -1,0 +1,32 @@
+Name A Few Sections That Are Included In Man Page?
+ USER COMMANDS, SYSTEM CALLS, LIBRARY CALLS.
+
+What Is The Function Of cp?
+ TO COPY FILES AND DIRECRTORY.
+
+What Command Would You Use to Find Out More Information About the pwd Command?
+ man pwd
+
+
+What Is the Function of the pwd Command?
+ PRINT CURRENT/ WORKING DIRECTORY.
+
+What Would Be The Current Directory If You Issued The cd .. Command At [GH05T@Labvm ~]$?
+ /home
+
+What Would Be The Current Directory If You Issued The cd .. Command At [GH05T@labvm home]$?​‌
+ /
+
+What Would Be The Current Directory If You Issued The cd .. Command At [GH05T@labvm /]$?
+ / BECAUSE THIS IS THROOT DIRECTORY AND THE ROOT DIRECTORY OF COURSE DOES NOT HAVE A PARENT FOLDER.
+
+Use The > Operator To Redirect The Output Of echo To a Text File Instead Of To The Screen: 
+GH05T@labvm ~]$ echo This is a message echoed to the terminal by echo. > some_text_file.txt
+No output was shown. 
+Question: Is that expected? Explain:
+ YES NO OUTPUT WAS EXPECTED BECAUSE THE OUT HAS ALREADY BEEN REDIRECTED TO THE TEXT FILE "some_text_file.txt" 
+
+What Are The Advantages Of Using The Linux Command Line?
+ Using the Linux command line has helped me understand how to interact with the operating system. I can easily create, 
+copy, move, and delete files using commands. It also saves time, gives me more control over the system and helps me
+improve my technical skills.
